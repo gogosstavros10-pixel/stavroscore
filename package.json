@@ -1,0 +1,24 @@
+{
+  "name": "stavroscore",
+  "version": "1.0.0",
+  "description": "StavrosCore - Custom PC Builds and Gaming Peripherals",
+  "main": "homepage.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gogosstavros10-pixel/stavroscore.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gogosstavros10-pixel/stavroscore/issues"
+  },
+  "homepage": "https://github.com/gogosstavros10-pixel/stavroscore#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
