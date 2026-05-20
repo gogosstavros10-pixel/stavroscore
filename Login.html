@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StavrosCore - Login</title>
+  <link rel="stylesheet" href="Login.css" />
+</head>
+<body>
+  <header>
+    <h1 class="Header1">Stavros<span>Core</span></h1>
+  </header>
+
+  <main style="display: flex; justify-content: center; align-items: center; min-height: 80vh;">
+    <div class="card">
+      <form class="form">
+        <div class="row">
+          <label for="email">Email:</label>
+          <input id="email" type="email" required />
+        </div>
+        <div class="row">
+          <label for="password">Password:</label>
+          <input id="password" type="password" required />
+        </div>
+        <div class="row button-row">
+          <input class="btn" type="button" value="Login" onclick="window.location.href='../homepage/homepage.html'" />
+        </div>
+        <div class="small">
+          Don’t have an account?
+          <a class="link" href="../Register/Register.html">Register</a>
+        </div>
+      </form>
+    </div>
+  </main>
+</body>
+</html>
